@@ -1,0 +1,13 @@
+{
+  "name": "@fullsparklabs/port",
+  "version": "1.0.0",
+  "description": "Kill processes on ports, reserve for projects",
+  "main": "index.js",
+  "bin": {
+    "port": "./index.js"
+  },
+  "type": "commonjs",
+  "repository": "https://github.com/Fullspark-Labs/port",
+  "keywords": ["port", "kill", "cli"],
+  "license": "MIT"
+}
